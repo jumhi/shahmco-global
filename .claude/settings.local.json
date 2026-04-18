@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 \"C:\\\\Users\\\\pc\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"luxury imperial corporate advisory UAE GCC premium services gold purple\" --design-system -p \"Shahmco Global\" -f markdown)",
+      "Bash(sed -i 's/oklch\\(10% 0.08 252/oklch\\(8% 0.12 300/g; s/oklch\\(12% 0.08 252/oklch\\(8% 0.12 300/g' components/nav.css components/wafloat.css)",
+      "Bash(sed -i 's/var\\(--font-sans\\)/var\\(--font-body\\)/g' components/wafloat.css)",
+      "Bash(sed -i 's/oklch\\(18% 0.025 250\\)/oklch\\(18% 0.040 300\\)/g; s/oklch\\(62% 0.20 245/oklch\\(52% 0.23 300/g' pages/contact.css)",
+      "Bash(sed -i 's/oklch\\(40% 0.22 248/oklch\\(35% 0.22 300/g; s/oklch\\(62% 0.22 250/oklch\\(52% 0.23 300/g' pages/home.css)",
+      "Bash(sed -i 's/oklch\\(55% 0.2 250/oklch\\(52% 0.23 300/g; s/oklch\\(50% 0.22 250/oklch\\(45% 0.22 300/g; s/oklch\\(14% 0.02 250\\)/oklch\\(10% 0.03 300\\)/g; s/oklch\\(60% 0.18 230/oklch\\(52% 0.23 300/g; s/oklch\\(55% 0.02 250\\)/oklch\\(48% 0.02 300\\)/g' pages/pricing.css)",
+      "Bash(sed -i 's/background: linear-gradient\\(135deg, var\\(--purple-500\\), var\\(--cyan-400\\)\\);/background: linear-gradient\\(135deg, var\\(--gold-bright\\), var\\(--gold-deep\\)\\);/g' pages/pricing.css)",
+      "Bash(sed -i 's/border-color: color-mix\\(in oklch, var\\(--purple-400\\) 55%, transparent\\);/border-color: color-mix\\(in oklch, var\\(--gold\\) 55%, transparent\\) !important;/g' pages/pricing.css)",
+      "Bash(curl -s http://localhost:5173/)",
+      "Read(//c/c/Users/pc/Downloads/**)"
+    ]
+  }
+}

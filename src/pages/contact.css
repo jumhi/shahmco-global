@@ -1,0 +1,234 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 24px;
+  align-items: start;
+}
+@media (max-width: 980px) {
+  .contact-grid { grid-template-columns: 1fr; }
+}
+
+/* ── Form card ── */
+.contact-form-card form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+@media (max-width: 640px) {
+  .form-row { grid-template-columns: 1fr; }
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.form-field label {
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: var(--tx-3);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.form-field label span {
+  color: var(--purple-300);
+  margin-left: 2px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  background: color-mix(in oklch, var(--bg-1) 60%, transparent);
+  border: 1px solid var(--glass-border);
+  border-radius: 10px;
+  color: var(--tx-1);
+  font-family: var(--font-body);
+  font-size: 14px;
+  padding: 12px 14px;
+  width: 100%;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  outline: none;
+}
+.form-field input::placeholder,
+.form-field textarea::placeholder { color: var(--tx-4); }
+.form-field select { cursor: pointer; }
+.form-field select option { background: oklch(18% 0.040 300); color: var(--tx-1); }
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: var(--purple-400);
+  box-shadow: 0 0 0 3px oklch(52% 0.23 300 / 0.14);
+  background: color-mix(in oklch, var(--bg-2) 70%, transparent);
+}
+.form-field textarea { resize: vertical; min-height: 130px; }
+
+.input-err {
+  border-color: oklch(60% 0.18 25) !important;
+  box-shadow: 0 0 0 3px oklch(60% 0.18 25 / 0.14) !important;
+}
+.field-err {
+  font-size: 11.5px;
+  color: oklch(65% 0.18 25);
+  letter-spacing: 0.02em;
+}
+
+.contact-submit {
+  width: 100%;
+  justify-content: center;
+  gap: 8px;
+  padding-block: 14px;
+  font-size: 13px;
+}
+.contact-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+.spin {
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.form-note {
+  font-size: 11px;
+  color: var(--tx-4);
+  line-height: 1.7;
+  text-align: center;
+  border-top: 1px solid var(--glass-border);
+  padding-top: 14px;
+  margin-top: -4px;
+}
+
+/* ── Success state ── */
+.contact-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 48px 24px;
+  gap: 16px;
+}
+.contact-success-ico {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  background: color-mix(in oklch, var(--purple-500) 16%, transparent);
+  border: 1px solid color-mix(in oklch, var(--purple-400) 40%, transparent);
+  color: var(--purple-300);
+}
+.contact-success h3 {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  color: var(--tx-1);
+  font-weight: 600;
+}
+.contact-success p {
+  color: var(--tx-3);
+  font-size: 14px;
+  line-height: 1.75;
+  max-width: 400px;
+}
+
+/* ── Sidebar ── */
+.contact-sidebar {
+  display: grid;
+  gap: 16px;
+}
+
+.contact-info-items {
+  display: grid;
+  gap: 18px;
+}
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.contact-info-ico {
+  width: 36px; height: 36px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  display: grid; place-items: center;
+  background: color-mix(in oklch, var(--purple-500) 14%, transparent);
+  border: 1px solid color-mix(in oklch, var(--purple-400) 28%, transparent);
+  color: var(--purple-300);
+}
+.contact-info-label {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--tx-4);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.contact-info-val {
+  font-size: 13px;
+  color: var(--tx-2);
+  line-height: 1.6;
+}
+.contact-info-val a {
+  color: var(--purple-300);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.contact-info-val a:hover { color: var(--purple-200); }
+
+/* ── License card ── */
+.contact-license-card {
+  display: grid;
+  gap: 10px;
+}
+.contact-license-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.contact-license-label {
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  color: var(--tx-4);
+  text-transform: uppercase;
+}
+.contact-license-val {
+  font-size: 12px;
+  color: var(--purple-300);
+  letter-spacing: 0.06em;
+}
+
+/* ── WhatsApp CTA card ── */
+.contact-wa-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-color: color-mix(in oklch, var(--wa-green) 35%, transparent) !important;
+  background: color-mix(in oklch, var(--wa-green) 6%, var(--glass-bg)) !important;
+}
+.contact-wa-ico { color: var(--wa-green); flex-shrink: 0; }
+.contact-wa-text { flex-grow: 1; }
+.contact-wa-title {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--tx-1);
+  margin-bottom: 3px;
+}
+.contact-wa-desc {
+  font-size: 12px;
+  color: var(--tx-3);
+  line-height: 1.5;
+}
+.contact-wa-btn {
+  flex-shrink: 0;
+  padding: 8px 14px !important;
+  font-size: 11.5px !important;
+  border-color: color-mix(in oklch, var(--wa-green) 40%, transparent) !important;
+  color: var(--wa-green) !important;
+}
+.contact-wa-btn:hover {
+  background: color-mix(in oklch, var(--wa-green) 14%, transparent) !important;
+}

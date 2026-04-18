@@ -1,0 +1,14 @@
+{
+  "name": "shahmco-global",
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "env": {
+    "RESEND_API_KEY": "@resend_api_key"
+  },
+  "functions": {
+    "api/**/*.js": {
+      "runtime": "nodejs18.x"
+    }
+  }
+}

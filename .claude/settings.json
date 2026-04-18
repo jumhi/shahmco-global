@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py \"C:\\\\Users\\\\pc\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"imperial purple gold dark luxury glassmorphism\" --domain style)",
+      "Bash(py \"C:\\\\Users\\\\pc\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"luxury gold serif premium\" --domain typography)",
+      "Bash(ls -la \"c:\\\\\\\\Users\\\\\\\\pc\\\\\\\\Downloads\\\\\\\\abi clause 2 f\\\\\\\\src\\\\\\\\\")"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+.svc-row {
+  padding: clamp(48px, 7vw, 88px) 0;
+  border-bottom: 1px solid var(--glass-border);
+  position: relative;
+}
+.svc-row--alt { background: color-mix(in oklch, var(--bg-1) 60%, transparent); }
+
+.svc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+
+.svc-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(26px, 3vw, 36px);
+}
+.svc-title-icon {
+  display: inline-flex;
+  align-items: center; justify-content: center;
+  width: 48px; height: 48px;
+  border-radius: 12px;
+  background: color-mix(in oklch, var(--purple-500) 16%, transparent);
+  color: var(--purple-200);
+  border: 1px solid color-mix(in oklch, var(--purple-400) 32%, transparent);
+}
+
+.svc-desc {
+  color: var(--tx-3);
+  font-size: 15px;
+  line-height: 1.8;
+  font-weight: 300;
+  margin-top: 16px;
+}
+
+.svc-note {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-left: 2px solid var(--purple-400);
+  background: color-mix(in oklch, var(--purple-500) 8%, transparent);
+  color: var(--tx-3);
+  font-size: 12.5px;
+  line-height: 1.7;
+  border-radius: 0 8px 8px 0;
+}
+.svc-note strong { color: var(--tx-1); }
+.svc-note--gold {
+  border-left-color: var(--gold);
+  background: color-mix(in oklch, var(--gold) 8%, transparent);
+}
+.svc-extended { display: grid; gap: 12px; }
+
+@media (max-width: 900px) {
+  .svc-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,71 @@
+:root {
+  /* ── Royal Purple palette (OKLCH, hue 292–305) ── */
+  --purple-50:  oklch(95% 0.035 294);
+  --purple-100: oklch(90% 0.055 294);
+  --purple-200: oklch(82% 0.09  294);
+  --purple-300: oklch(72% 0.15  296);   /* highlight / text accent */
+  --purple-400: oklch(62% 0.20  298);   /* borders, interactive */
+  --purple-500: oklch(52% 0.23  300);   /* primary accent */
+  --purple-600: oklch(42% 0.22  302);   /* deep accent */
+  --purple-700: oklch(32% 0.18  304);
+  --purple-800: oklch(22% 0.12  305);
+
+  /* ── Lavender / violet edge highlights ── */
+  --violet-300: oklch(78% 0.14  278);
+  --violet-400: oklch(66% 0.18  275);
+
+  /* ── Gold (primary brand accent — matches phoenix logo) ── */
+  --gold:       oklch(82% 0.14  85);
+  --gold-bright:oklch(90% 0.14  85);
+  --gold-dim:   oklch(68% 0.11  85);
+  --gold-deep:  oklch(54% 0.13  82);
+
+  /* ── Dark backgrounds — deep purple-tinted, near-black ── */
+  --bg-0: oklch(10% 0.028 300);   /* page background — deepest */
+  --bg-1: oklch(14% 0.034 300);   /* section alt */
+  --bg-2: oklch(18% 0.040 300);   /* raised surfaces */
+  --bg-3: oklch(23% 0.048 300);   /* elevated cards */
+  --ring: oklch(28% 0.056 300);
+
+  /* ── Text — purple-tinted whites ── */
+  --tx-1: oklch(97% 0.008 295);
+  --tx-2: oklch(82% 0.015 295);
+  --tx-3: oklch(65% 0.025 298);
+  --tx-4: oklch(48% 0.030 300);
+
+  /* ── Glassmorphism — purple tinted ── */
+  --glass-bg:          color-mix(in oklch, var(--bg-2) 58%, transparent);
+  --glass-bg-strong:   color-mix(in oklch, var(--bg-2) 85%, transparent);
+  --glass-border:      color-mix(in oklch, var(--purple-300) 24%, transparent);
+  --glass-border-strong: color-mix(in oklch, var(--purple-300) 45%, transparent);
+  --glass-blur:        20px;
+  --glass-shadow:      0 10px 40px -12px oklch(8% 0.10 300 / 0.75),
+                       inset 0 1px 0 oklch(100% 0 0 / 0.07);
+  --glass-shadow-hi:   0 20px 70px -14px oklch(8% 0.12 300 / 0.90),
+                       inset 0 1px 0 oklch(100% 0 0 / 0.10);
+
+  /* ── Gold glass variant (for featured cards) ── */
+  --glass-gold-border: color-mix(in oklch, var(--gold) 35%, transparent);
+  --glass-gold-shadow: 0 16px 60px -14px oklch(72% 0.14 85 / 0.30),
+                       inset 0 1px 0 oklch(90% 0.12 85 / 0.12);
+
+  /* ── WhatsApp green ── */
+  --wa-green: oklch(72% 0.18 148);
+
+  /* ── Spacing (4pt scale) ── */
+  --sp-1: 4px; --sp-2: 8px;  --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 20px; --sp-6: 24px; --sp-8: 32px; --sp-10: 40px;
+  --sp-12: 48px; --sp-16: 64px; --sp-20: 80px; --sp-24: 96px;
+
+  /* ── Border radii ── */
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px; --radius-xl: 24px;
+
+  /* ── Typography — Cormorant Garamond (heads) + DM Sans (body) + JetBrains Mono ── */
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-body:  "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono:  "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+
+  /* ── Easing ── */
+  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
