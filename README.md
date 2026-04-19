@@ -1,4 +1,5 @@
-# Shahmco Global — Website
+
+<!-- deploy --># Shahmco Global — Website
 
 React 18 + TypeScript + Vite. Innovation Blue dark theme with glassmorphism, Framer Motion animations, Supabase Edge Function contact form, and a vertical WhatsApp glass pill.
 
